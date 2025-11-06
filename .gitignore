@@ -1,0 +1,21 @@
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Build output
+dist/
+
+# Environment files
+.env
+
+# Jest coverage
+coverage/
