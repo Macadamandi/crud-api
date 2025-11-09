@@ -1,6 +1,6 @@
 import http from 'node:http';
 import dotenv from 'dotenv';
-import { usersRouter } from './routes/usersRouter.js';
+import { usersRouter } from '@/routes/userRoutes';
 
 dotenv.config();
 
