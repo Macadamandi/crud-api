@@ -38,12 +38,6 @@ npm run start:dev
 npm run start:prod
 ```
 
-- **Horizontal scaling**:
-
-```bash
-npm run start:multi
-```
-
 ## Code Quality
 
 - Run ESLint:
