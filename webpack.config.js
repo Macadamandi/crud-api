@@ -1,22 +1,26 @@
-import path from "path";
+// webpack.config.js
+const path = require('path');
 
-export default {
-  entry: "./src/server.ts",
-  target: "node",
-  mode: "production",
+module.exports = {
+  entry: './src/server.ts',
+  target: 'node',
+  mode: 'production',
   output: {
-    path: path.resolve("./dist"),
-    filename: "server.js",
-    libraryTarget: "commonjs2",
+    path: path.resolve(__dirname, 'dist'),
+    filename: 'server.js',
+    libraryTarget: 'commonjs2',
   },
   resolve: {
-    extensions: [".ts", ".js"],
+    extensions: ['.ts', '.js'],
+    alias: {
+      '@': path.resolve(__dirname, 'src'),
+    },
   },
   module: {
     rules: [
       {
         test: /\.ts$/,
-        use: "ts-loader",
+        use: 'ts-loader',
         exclude: /node_modules/,
       },
     ],

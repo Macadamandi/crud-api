@@ -1,12 +1,15 @@
 export default {
-  testEnvironment: "node",
-  testPathIgnorePatterns: ["/node_modules/"],
-  testMatch: ["**/?(*.)+(test).ts"],
-  moduleFileExtensions: ["ts", "js", "json"],
+  testEnvironment: 'node',
+  testPathIgnorePatterns: ['/node_modules/'],
+  testMatch: ['**/?(*.)+(test).ts'],
+  moduleFileExtensions: ['ts', 'js', 'json'],
   restoreMocks: true,
   resetMocks: true,
-  moduleDirectories: ["node_modules", "<rootDir>/src"],
+  moduleDirectories: ['node_modules', '<rootDir>/src'],
   transform: {
-    "^.+\\.ts?$": "ts-jest",
+    '^.+\\.ts?$': 'ts-jest',
+  },
+  moduleNameMapper: {
+    '^@/(.*)$': '<rootDir>/src/$1',
   },
 };
